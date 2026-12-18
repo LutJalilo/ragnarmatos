@@ -1,0 +1,49 @@
+.hero .wst{position:relative;width:min(100%,410px);height:clamp(460px,calc(100svh - 130px),640px);margin:8px auto 0;border-radius:22px;overflow:hidden;background:#000;color:#fff;box-shadow:0 40px 70px -34px #000,0 0 0 1px #ffffff22;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:pointer}
+.wst .hs{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none}
+.wst .hs.on{opacity:1}
+.wst:before,.wst:after{content:"";position:absolute;left:0;right:0;height:26%;z-index:1;pointer-events:none}
+.wst:before{top:0;background:linear-gradient(#000b,#0000)}.wst:after{bottom:0;height:38%;background:linear-gradient(#0000,#000d)}
+.wtop,.wbot{position:absolute;left:0;right:0;z-index:3;transition:opacity .2s}
+.wtop{top:0;padding:10px 10px 0}.wbot{bottom:0;padding:0 16px 14px;text-align:center}
+.wbars{display:flex;gap:4px}.wbars i{flex:1;height:3px;border-radius:3px;background:#ffffff59;overflow:hidden}
+.wbars b{display:block;height:100%;background:#fff;transform-origin:left;transform:scaleX(0)}
+.whead{display:flex;align-items:center;gap:10px;margin-top:10px}
+.whead img{width:40px;height:40px;border-radius:50%;background:#f2b632}
+.whead p{margin:0;flex:1;min-width:0;line-height:1.25;text-align:left}.whead strong{display:block;font-size:.95rem}.whead small{font-size:.78rem;color:#ffffffd0}
+.wst .whead button{position:static;width:36px;height:36px;flex:none;border:0;border-radius:50%;background:#0006;color:#fff;display:grid;place-items:center;padding:0;cursor:pointer}
+.wcap{margin:0 0 12px;font-weight:700;font-size:1.35rem;text-shadow:0 1px 8px #000}
+.wrep{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:99px;border:1px solid #ffffff66;background:#0007;color:#fff;font-weight:600;text-decoration:none}
+.wrep svg{width:18px;height:18px}.wrep:hover{background:#1f9d57}
+.wst.held .whead,.wst.held .wbot{opacity:0}
+.whead{transition:opacity .2s}
+.wst:focus-visible{outline:3px solid #f2b632;outline-offset:3px}
+.hero .wst{border-left:12px solid var(--gold)}
+#md .sheet{background:var(--bg2);color:var(--cream);border:1px solid #f6f5ee1a;border-left:12px solid var(--gold);border-radius:24px;box-shadow:0 30px 70px -30px #000}
+#md .sheet h3{color:var(--cream)}#md .sheet .sub{color:#c3d3c8}
+#md textarea{background:#0f2a1c;color:var(--cream);border-color:#2f5a41;line-height:1.5}
+#md textarea:focus{border-color:var(--gold)}
+#md .btn.s{background:transparent;color:var(--cream);border:1px solid #f6f5ee55}
+@media(max-width:600px){.hero .wst,#md .sheet{border-left-width:9px}#md .sheet{border-radius:24px 24px 0 0;padding:22px 18px}}
+.hero .wst{height:clamp(420px,calc(100svh - 210px),540px)}
+#md .sheet{padding:18px 20px}#md .sheet h3{font-size:1.25rem;margin:0 0 10px}#md .sheet .sub{display:none}
+#md textarea{height:104px;min-height:0;font-size:16px;line-height:1.4;padding:10px 12px}
+#md .sheet .row{margin-top:10px!important}#md .sheet .btn{min-height:42px;padding:8px 14px}
+@media(max-width:600px){#md .sheet{padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px))}}
+.hero h2.bvs{margin:14px 0 0;font:700 clamp(1.2rem,2.2vw,1.6rem)/1.3 var(--d);color:var(--gold);max-width:30ch;text-align:left}
+.hero .row,.hero .wst{opacity:1!important;visibility:visible!important}
+/* o destaque a negrito cria um span interno: fica em linha, sem herdar o estilo da coluna */
+.trust span span{display:inline!important;padding:0!important;margin:0!important;border:0!important;min-height:0!important;flex:none!important}
+.trust span span:before,.trust span span:after{content:none!important}
+/* telemóveis: nome completo no cabeçalho */
+@media(max-width:480px){header .w{gap:8px!important}header .brand{gap:8px!important;min-width:0;margin-right:auto}header .brand img{width:36px!important;height:36px!important}header .brand b{font-size:.92rem!important;white-space:nowrap}header .brand small{font-size:.66rem!important;white-space:nowrap}header #lang{font-size:.85rem}}
+@media(max-width:370px){header .w{gap:5px!important}header .brand img{display:none}}
+/* ecrãs grandes e TV: tudo cresce em proporção, para se ler à distância */
+@media(min-width:1800px) and (min-height:900px){html{zoom:1.25}}
+@media(min-width:2400px) and (min-height:1200px){html{zoom:1.6}}
+@media(min-width:3400px) and (min-height:1800px){html{zoom:2.4}}
+@media(max-width:370px){header .brand img{display:block;width:30px!important;height:30px!important}header .brand{gap:6px!important}header .brand b{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;font-size:.85rem!important;line-height:1.1}header .brand small{display:none}}
+@media(max-width:700px){.hero h1{font-size:clamp(1.9rem,9vw,2.8rem)!important}.hero h2.bvs{font-size:1.1rem}}
+/* todos os botões com borda, na cor do próprio texto */
+button,.btn,.soc a,a.wrep,#wf,header #lang,#md .btn,#md .btn.s,.wst .whead button{border:2px solid color-mix(in srgb,currentColor 55%,transparent)!important}
+/* a foto fica sempre no seu lugar, sem subir para cima dos cartões */
+.about>img{translate:none!important}

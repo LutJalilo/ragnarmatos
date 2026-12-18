@@ -1,0 +1,28 @@
+{
+ "name": "Ragnar Matos",
+ "short_name": "Ragnar Matos",
+ "description": "Engenheiro agrónomo, empreendedor e avicultor em Mocuba, Zambézia. Frango e alho nacional, projectos de aviários e campos de produção, e consultoria agronómica.",
+ "lang": "pt",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#0d2418",
+ "theme_color": "#0d2418",
+ "icons": [
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "img/logo.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
